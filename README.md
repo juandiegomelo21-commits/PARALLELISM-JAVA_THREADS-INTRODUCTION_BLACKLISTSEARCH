@@ -3,6 +3,9 @@
 ### Arquitecturas de Software - ARSW
 ## Ejercicio Introducción al paralelismo - Hilos - Caso BlackListSearch
 
+### Integrantes
+- Juan Diego Melo
+
 
 ### Dependencias:
 ####   Lecturas:
@@ -85,5 +88,33 @@ Con lo anterior, y con los tiempos de ejecución dados, haga una gráfica de tie
 
 3. De acuerdo con lo anterior, si para este problema en lugar de 100 hilos en una sola CPU se pudiera usar 1 hilo en cada una de 100 máquinas hipotéticas, la ley de Amdahls se aplicaría mejor?. Si en lugar de esto se usaran c hilos en 100/c máquinas distribuidas (siendo c es el número de núcleos de dichas máquinas), se mejoraría?. Explique su respuesta.
 
+---
 
+## Respuestas
+
+### Parte I.2.4 — `start()` vs `run()`
+
+_Pendiente: correr `CountThreadsMain` con `start()` y luego con `run()`, pegar evidencia de la salida de consola, y explicar la diferencia._
+
+### Parte II.I — Optimización de la búsqueda paralela (para discutir)
+
+_Pendiente._
+
+### Parte III — Evaluación de desempeño
+
+_Pendiente: tabla de tiempos de ejecución (1 hilo, núcleos, 2x núcleos, 50 hilos, 100 hilos), capturas de jVisualVM, y gráfica de tiempo vs. número de hilos._
+
+### Parte IV — Preguntas de análisis (Ley de Amdahl)
+
+**1. ¿Por qué el mejor desempeño no se logra con 500 hilos? ¿Cómo se compara con 200?**
+
+_Pendiente._
+
+**2. ¿Cómo se comporta la solución usando tantos hilos como núcleos comparado con el doble de núcleos?**
+
+_Pendiente._
+
+**3. ¿Se aplicaría mejor la ley de Amdahl con 100 máquinas (1 hilo c/u) en vez de 100 hilos en 1 CPU? ¿Y con c hilos en 100/c máquinas?**
+
+_Pendiente._
 

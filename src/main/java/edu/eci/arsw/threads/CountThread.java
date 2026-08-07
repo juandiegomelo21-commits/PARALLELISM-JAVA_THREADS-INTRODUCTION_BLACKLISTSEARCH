@@ -11,18 +11,19 @@ package edu.eci.arsw.threads;
  */
 public class CountThread extends Thread {
 
-    private final int a;
-    private final int b;
+    private final int limiteInferior;
+    private final int limiteSuperior;
 
-    public CountThread(int a, int b) {
-        this.a = a;
-        this.b = b;
+    public CountThread(String nombre, int limiteInferior, int limiteSuperior) {
+        super(nombre);
+        this.limiteInferior = limiteInferior;
+        this.limiteSuperior = limiteSuperior;
     }
 
     @Override
     public void run() {
-        for (int i = a; i <= b; i++) {
-            System.out.println(i);
+        for (int numero = limiteInferior; numero <= limiteSuperior; numero++) {
+            System.out.println(getName() + " -> " + numero);
         }
     }
 }
