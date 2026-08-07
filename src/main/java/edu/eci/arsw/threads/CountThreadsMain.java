@@ -11,8 +11,23 @@ package edu.eci.arsw.threads;
  */
 public class CountThreadsMain {
     
-    public static void main(String a[]){
-        
+    private static final int[][] RANGOS_JUAN = {
+        {0, 99},
+        {99, 199},
+        {200, 299}
+    };
+
+    public static void main(String args[]){
+
+        CountThread[] hilosDeJuan = new CountThread[RANGOS_JUAN.length];
+
+        for (int i = 0; i < RANGOS_JUAN.length; i++) {
+            hilosDeJuan[i] = new CountThread("Hilo-Juan-" + (i + 1), RANGOS_JUAN[i][0], RANGOS_JUAN[i][1]);
+        }
+
+        for (CountThread hilo : hilosDeJuan) {
+            hilo.start();
+        }
     }
     
 }
